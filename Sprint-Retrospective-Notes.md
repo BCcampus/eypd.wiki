@@ -1,33 +1,4 @@
-Skip to content
-This repository
-Search
-Pull requests
-Issues
-Gist
- @kathreenriel
- Sign out
- Unwatch 9
-  Star 0
- Fork 1 BCcampus/eypd Private
- Code  Issues 32  Pull requests 1  Projects 1  Wiki  Pulse  Graphs  Settings
-Page HistoryNew Page
-Editing Home
- 
-Home
-Write  Preview
-h1 h2 h3      B i        Edit mode:  
-Block Elements
-Span Elements
-Miscellaneous
-Paragraphs & Breaks
-Headers
-Blockquotes
-Lists
-Code Blocks
-Horizontal Rules
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
 
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
 
 
 Notes on Sprint Tasks Accomplished
