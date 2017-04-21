@@ -25,11 +25,13 @@ Create a new ticket in the Sprint (if is related to the ongoing Sprint task)
 2. Determine the priority of the revision based on the purpose and context of the content. Add a task to the product backlog if necessary. 
 
 Brad
+
 Some tasks were overestimated but this left time for development and review of other tasks. 
 Important that the review process be considered/given time so that both Alex and Brad can review the code. 
 Process seems fluid. 
 
 Kathreen
+
 The Sprint week was a great success. Lots of work completed in 4 days!
 Will work on the Validation phase so that Paula is more informed when tasks are to be reviewed.
 Will work on communicating what validating work has been done and self assign tasks where necessary. 
