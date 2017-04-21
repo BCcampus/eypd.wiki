@@ -2,8 +2,12 @@ Review of Sprint:
 Summary of Goals for Next Sprint: April 24 - 28 
 * Break down larger sprint tasks into smaller tasks
 * Create more product tasks when further revisions to content, links  or 'clean up' is needed
-* Consider time for review of code when alloting time
+* Consider time for review of code when alloting time for tasks
 * Clarify Validation work to be done and by whom
+
+***
+
+Notes: 
 
 
 Alex:
