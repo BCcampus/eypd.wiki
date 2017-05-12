@@ -1,8 +1,8 @@
 **Notes About The Task Results For Each Sprint**
 
-Sprint [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-May-8-12-Summary-and-Notes) May 8- 12 
+Sprint Review [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-May-8-12-Summary-and-Notes) May 8- 12 
 
-Sprint  [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Notes-from-Sprint-Meeting-April-24---28) April 24- 28 
+Sprint Review  [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Notes-from-Sprint-Meeting-April-24---28) April 24- 28 
 
 Sprint April 18- 21 [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Retrospect-Meeting-April-21-Sprint---Personalized-and-Clarifying-Functionality:-April-18-21) of Retrospective Meeting
 
