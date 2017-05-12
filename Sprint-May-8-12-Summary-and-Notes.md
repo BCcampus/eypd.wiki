@@ -6,8 +6,8 @@
 * The validation process kept the pace with the development tasks. 
 
 **Challenges**
-Validation task #79 many possibilities and specifications to considering creating a minimal viable product to build upon. (see Alex's graphic/notes/summary)
-Couldn't always replicate problems in development as seen on the certification server
+* Validation task #79 many possibilities and specifications to considering creating a minimal viable product to build upon. (see Alex's graphic/notes/summary)
+* Couldn't always replicate problems in development as seen on the certification server
  
 
 **Goals for Next Sprint**
