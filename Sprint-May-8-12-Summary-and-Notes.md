@@ -11,6 +11,6 @@ Couldn't always replicate problems in development as seen on the certification s
  
 
 **Goals for Next Sprint**
-Break down goals/objectives for large investigation tasks (such as 79)to refine exploration
-Review and articulate communication process for validation
-Review and mitigate if necessary  implications of pushing tasks to production on a Monday morning
+* Break down goals/objectives for large investigation tasks (such as 79)to refine exploration
+* Review and articulate communication process for validation
+* Review and mitigate if necessary  implications of pushing tasks to production on a Monday morning
