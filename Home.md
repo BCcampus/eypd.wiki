@@ -1,11 +1,12 @@
 **Notes About The Task Results For Each Sprint**
 
-Refining Functionality Sprint
+Refining Functionality Sprint  
 Sprint Review [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-May-8-12-Summary-and-Notes) May 8- 12 
 
-Personalized Functionality Sprint
+Personalized Functionality Sprint  
 Sprint Review  [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Notes-from-Sprint-Meeting-April-24---28) April 24- 28   
 
 Clarifying Functionality and Investigation of Collaborative and Interactive Functionality
-Sprint April 18- 21 [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Retrospect-Meeting-April-21-Sprint---Personalized-and-Clarifying-Functionality:-April-18-21) of Retrospective Meeting 
+Sprinet  
+April 18- 21 [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Retrospect-Meeting-April-21-Sprint---Personalized-and-Clarifying-Functionality:-April-18-21) of Retrospective Meeting 
 [9.1](https://github.com/BCcampus/eypd/wiki/Sprint-Retrospective-Notes) March 13- March 24
