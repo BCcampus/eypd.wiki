@@ -20,7 +20,7 @@ After investigating potential options and plugins available to sort, view and do
 **Next step: **
 * Consult with Brad and to refine the code (especially SQL) so that specific data (not extraneous information like passwords/user IDS) can be exported. 
 
-Investigate notification system #79
+**Investigate notification system #79**
 This is a continuation of a task initiated January 24, 2017. Alex continued Brad's investigation of Wordpress functions and external services that would provide a push notification system to alert users to new content. Alex researched Canadian and U.S. services and recommended Mailchimp based on their positive industry reputation, compliance with security and ease of use. Alex initiated experimentation of the Mailchimp service to push notifications. 
 **Next Steps:**
 * Create early years Mailchimp Account
