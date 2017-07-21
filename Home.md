@@ -1,5 +1,8 @@
 **Notes About The Task Results For Each Sprint**
 
+Organizer Refinement and Notification Sprints [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-Summary-and-Notes-July-21,-2017)
+July 10-July 21
+
 Refining Functionality Sprint  
 Sprint Review [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-May-8-12-Summary-and-Notes) May 8- 12 
 
