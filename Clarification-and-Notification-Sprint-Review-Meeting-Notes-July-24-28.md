@@ -9,7 +9,8 @@ Lots of refinements were completed to clarify user navigation.
 
 * Issue #198 Post An Event Form: Confirmation Message for Uploading a Graphic 
 (see additional notes copied from Alex below).
-* Some development issues (over the last three weeks) took longer than expected. 
+* Some development issues (over the last three weeks) took longer than expected.
+ 
 **Next Steps:**
 Brad was asked to review some of the development work completed by Alex. 
 Alex requested that all "Done" items that are to go live (some items after Brad's review) to be put in the "Live" column. 
