@@ -1,12 +1,21 @@
 This Sprint Review Meeting included discussion about the Sprint July 24- 28 summarized web development for the last three weeks.
 
+
 July 24-July 28
-Lots of refinements were completed to clarify user navigation throughout the early years site. 
+**Positive Results:**
+Lots of refinements were completed to clarify user navigation. 
 
-Challenges:
-Issue #198 Post An Event Form: Confirmation Message for Uploading a Graphic
-Copied notes from Alex below: 
+**Challenges:**
 
+* Issue #198 Post An Event Form: Confirmation Message for Uploading a Graphic 
+(see additional notes copied from Alex below).
+* Some development issues (over the last three weeks) took longer than expected. 
+**Next Steps:**
+Brad was asked to review some of the development work completed by Alex. 
+Alex requested that all "Done" items that are to go live (some items after Brad's review) to be put in the "Live" column. 
+
+
+Details About #198
 @kathreenriel After trying a couple of ideas, I did not find a satisfactory solution. While the functionality is simple, the implementation is tricky. We need to find a reliable way of detecting, and then updating the page with a confirmation message when the media managers "Save Banner Image" button is clicked. (This button inserts an image with a custom class of "banner" into post content).
 
 Thinking ahead:
