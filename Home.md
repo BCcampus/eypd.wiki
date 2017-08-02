@@ -1,6 +1,6 @@
 **Notes About The Task Results For Each Sprint**
 
-Clarification and Notification Spring Review Meeting [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Clarification-and-Notification-Sprint-Review-Meeting-Notes-July-24-28)
+Clarification and Notification Spring Review Meeting [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Clarification-and-Notification-Sprint-Review-Meeting-Notes-July-24-28) July 24- July 28 
 
 Organizer Refinement and Notification Sprint Review [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-Summary-and-Notes-July-21,-2017)
 July 10-July 21
