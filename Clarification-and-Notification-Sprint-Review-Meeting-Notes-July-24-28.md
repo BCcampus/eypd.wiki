@@ -1,5 +1,24 @@
 This Sprint Review Meeting included discussion about the Sprint July 24- 28 summarized web development for the last three weeks.
 
+**August 3, 2017**
+Update
+#191
+#198
+#112
+#203
+are going back to the Product Backlog.
+
+Going live on production are 
+#192
+#206
+#194
+#112
+#177
+#202
+#176
+
+
+
 
 July 24-July 28
 **Positive Results:**
@@ -30,10 +49,6 @@ Could't find a way of setting the Media Manager panel to default to the "Feature
 Difficulty detecting when a featured image was added to a post that hasn't yet been created on the front-end form, and displaying the confirmation message.
 
 
-August 3, 2017 Update
-#191
-#198
-#112
-#203
-are going back to the Product Backlog.
+
+
 
