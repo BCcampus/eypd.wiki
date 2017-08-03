@@ -30,3 +30,10 @@ Could't find a way of setting the Media Manager panel to default to the "Feature
 Difficulty detecting when a featured image was added to a post that hasn't yet been created on the front-end form, and displaying the confirmation message.
 
 
+August 3, 2017 Update
+#191
+#198
+#112
+#203
+are going back to the Product Backlog.
+
