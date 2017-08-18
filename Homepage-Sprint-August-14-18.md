@@ -11,7 +11,8 @@ This was completed. Once this function goes live on production, Alex will change
 
 **#211 Homepage: Change description titles in search section:** Modifications to the descriptions of the search fields were completed based on user feedback to provide clearer direction as to how to interact with the search functions. 
 
-**#212 Homepage: Create a What’s trending section ** Alex investigated this mechanism and more investigation is required. Questions to consider:
+**#212 Homepage: Create a What’s trending section**
+Alex investigated this mechanism and more investigation is required. Questions to consider:
 What will the trending function display? Just text? If just text does this balance with the design of the page which at present is mostly text. If graphic and text is displayed how will training events without banner images be displayed? 
 Where will the trending section be located on the page?
 Kathreen recommended this task go into the product backlog for more investigation of these questions. 
