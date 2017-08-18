@@ -1,6 +1,6 @@
 **Notes About The Task Results For Each Sprint**
 
-Homepage Sprint[Summary and Notes](https://github.com/BCcampus/eypd/wiki/Homepage-Sprint-August-14-18) August 14-18
+Homepage Sprint [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Homepage-Sprint-August-14-18) August 14-18
 
 Clarification and Notification Spring Review Meeting [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Clarification-and-Notification-Sprint-Review-Meeting-Notes-July-24-28) July 24- July 28 
 
