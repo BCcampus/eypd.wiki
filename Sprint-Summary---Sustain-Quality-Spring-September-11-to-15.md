@@ -31,7 +31,10 @@ REALLY appreciates the team working through sprint issues even with when present
 Concurred with expressed achievements of both plugins not only providing more functionality but also increasing  engagement of the advisory group and general users to use the early years site with more informed intention. 
 
 Challenges:
-Would like to see sprint tasks that affect user experience (such as #224) as a priority for completion in future sprints.  
+Would like to see sprint tasks that affect user experience (such as #224) as a priority for completion in future sprints. 
+ 
+**Clint: **
+Agreed with Kathreen about the willingness of team to work through issues that reveal complexity. Appreciates the opportunity to observe the process. 
 
 Items in Done Column will go Live Monday morning: 9:00 am
 
