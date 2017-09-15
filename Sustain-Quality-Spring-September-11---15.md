@@ -28,7 +28,16 @@ Kathreen:
 Concurred with expressed achievements of both plugins not only providing more functionality but also increasing  engagement of the advisory group and general users to use the early years site with more informed intention. 
 
 Challenges:
-Would like to see sprint tasks that affect user experience as a priority for completion in future sprints.  
+Would like to see sprint tasks that affect user experience (such as #224) as a priority for completion in future sprints.  
+
+Items in Done Column will go Live Monday morning: 9:00 am
+
+Future Considerations:
+* Messing with the Media Manager has implications! Consider parameters/technical debt for any future modifications related to the Media Manager. 
+* For tasks that go longer than planned let Kathreen know so that decision can be made to reduce Sprint task items if necessary. 
+* Look at User export data to ensure it follows privacy regulations. 
+* Identify pattern for why drafts are being (or were) created. 
+
 
  
  
