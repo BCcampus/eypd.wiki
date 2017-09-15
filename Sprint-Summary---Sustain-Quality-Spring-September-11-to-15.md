@@ -33,7 +33,7 @@ Concurred with expressed achievements of both plugins not only providing more fu
 Challenges:
 Would like to see sprint tasks that affect user experience (such as #224) as a priority for completion in future sprints. 
  
-**Clint: **
+**Clint:**
 Agreed with Kathreen about the willingness of team to work through issues that reveal complexity. Appreciates the opportunity to observe the process. 
 
 Items in Done Column will go Live Monday morning: 9:00 am
