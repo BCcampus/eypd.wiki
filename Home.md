@@ -1,6 +1,6 @@
 **Notes About The Task Results For Each Sprint**
 
-Sustain Quality Sprint [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-Summary-and-Notes-July-21,-2017) September 11-15 
+Sustain Quality Sprint: [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Sprint-Summary---Sustain-Quality-Spring-September-11--15) September 11-15 
 
 Homepage Sprint [Summary and Notes](https://github.com/BCcampus/eypd/wiki/Homepage-Sprint-August-14-18) August 14-18
 
