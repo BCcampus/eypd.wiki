@@ -10,7 +10,7 @@ The sprint went smoothly with now roadblocks or unusual delays
 It would be helpful to set aside some time to 'clean up' code to maintain quality. 
 
 Brad
-Sprint went well. Inspired to organize and clean up code that was created for future work/readability/industry standards. There was a lot done during this sprint that is not obvious on the front-end.
+Sprint went well. Any assets required were provided by Robyn. Inspired to organize and clean up code that was created for future work/readability/industry standards. There was a lot done during this sprint that is not obvious on the front-end.
  
 **Challenges:**
 It would be helpful to discuss/clarify the meaning and context of engagement as it relates to aims and purpose of web development tasks. 
