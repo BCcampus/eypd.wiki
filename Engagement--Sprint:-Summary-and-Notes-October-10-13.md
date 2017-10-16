@@ -26,7 +26,7 @@ Time squeeze between the validation and the analytics project work.
 Kathreen:
 Super excited to show the advisory group the work completed on this Sprint.
 
-**Challenges: **
+**Challenges:**
 Recognizes that the "squeeze experience" of trying to validate issues in time for Alex and Brad to clarify and correct code.
 Requested to see transfer of work to production delayed until January 8, 2018
  
