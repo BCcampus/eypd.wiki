@@ -17,5 +17,6 @@ Student Thesis: Exploring progressive web applications for health care. The [sug
 # Tools
 [Another Tool](https://www.webpagetest.org/result/171027_CM_c38c3f1146cfc4f00868ebe4ae3e4811/) other than Lighthouse? 
 
-Resources[Resources](https://www.amazon.com/Building-Progressive-Web-Apps-Bringing/dp/1491961651/ref=as_sl_pc_qf_sp_asin_til?tag=raymondcamd06-20&linkCode=w00&linkId=c66f6cdac864d7f565434fe402c147a3&creativeASIN=1491961651)
+Resources:
+[Book: Building Progressive Web Apps](https://www.amazon.com/Building-Progressive-Web-Apps-Bringing/dp/1491961651/ref=as_sl_pc_qf_sp_asin_til?tag=raymondcamd06-20&linkCode=w00&linkId=c66f6cdac864d7f565434fe402c147a3&creativeASIN=1491961651)
 
