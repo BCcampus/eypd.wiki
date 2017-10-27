@@ -10,7 +10,7 @@ Google Chrome Summit 2017
 
 [Wordpress + PWA's](https://www.youtube.com/watch?v=Di7RvMlk9io) information starts at 10:13
 
-Progressive Web Apps:[Integrating with Browsers and Operating Systems](https://www.youtube.com/watch?v=_sLa0qhuqcA&feature=youtu.be&t=32m31s) **Improved Add To Homescreen starts at 6:30**
+Progressive Web Apps:[Integrating with Browsers and Operating Systems](https://www.youtube.com/watch?v=_sLa0qhuqcA&feature=youtu.be&t=32m31s) **(Improved 'Add To Homescreen' starts at 6:30)**
 
 [Kick Starting ](https://www.youtube.com/watch?v=goafiwzhKMI)  Your Journey to Progressive Web Apps. This is a good overview with specific examples for non-techies. Effective summary/pitch for other project managers. 
 
