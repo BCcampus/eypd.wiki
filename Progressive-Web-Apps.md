@@ -16,6 +16,7 @@ Progressive Web Apps:[Integrating with Browsers and Operating Systems](https://w
 
 # Research
 Student Thesis: Exploring progressive web applications for health care. The [suggested guidelines](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1143994&dswid=-4559)  near the end of this thesis may be helpful.  
+
 [Student Thesis](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1105475&dswid=-4559)  Can this PWA's match Native Android Applications in performance
 
 # Tools
@@ -23,5 +24,5 @@ Student Thesis: Exploring progressive web applications for health care. The [sug
 
 # Resources
 
-[Book: Building Progressive Web Apps](https://www.amazon.com/Building-Progressive-Web-Apps-Bringing/dp/1491961651/ref=as_sl_pc_qf_sp_asin_til?tag=raymondcamd06-20&linkCode=w00&linkId=c66f6cdac864d7f565434fe402c147a3&creativeASIN=1491961651)
+Book: [Building Progressive Web Apps](https://www.amazon.com/Building-Progressive-Web-Apps-Bringing/dp/1491961651/ref=as_sl_pc_qf_sp_asin_til?tag=raymondcamd06-20&linkCode=w00&linkId=c66f6cdac864d7f565434fe402c147a3&creativeASIN=1491961651)
 
