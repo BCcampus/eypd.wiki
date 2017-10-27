@@ -25,4 +25,9 @@ Student Thesis: Exploring progressive web applications for health care. The [sug
 # Resources
 
 Book: [Building Progressive Web Apps](https://www.amazon.com/Building-Progressive-Web-Apps-Bringing/dp/1491961651/ref=as_sl_pc_qf_sp_asin_til?tag=raymondcamd06-20&linkCode=w00&linkId=c66f6cdac864d7f565434fe402c147a3&creativeASIN=1491961651)
-
+ 
+* https://developers.google.com/web/progressive-web-apps/ 
+* https://alistapart.com/article/yes-that-web-project-should-be-a-pwa
+* https://developer.mozilla.org/en-US/docs/Web/Manifest
+* https://developers.google.com/web/fundamentals/primers/service-workers/
+* https://serviceworke.rs/ 
