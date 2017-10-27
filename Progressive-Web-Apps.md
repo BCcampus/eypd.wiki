@@ -1,5 +1,5 @@
 # Overview
-[This article](https://medium.com/samsung-internet-dev/6-myths-of-progressive-web-apps-81e28ca9d2b1)(published Oct. 7 2017) describes PWA's what they are and what they are not. 
+[This article](https://medium.com/samsung-internet-dev/6-myths-of-progressive-web-apps-81e28ca9d2b1)(published Oct. 7 2017)  describes PWA's what they are and what they are not. 
 
 Good Summary of [Progressive Web App Features](http://thinking.edynamic.net/are-progressive-web-apps-the-future-of-apps)
 
