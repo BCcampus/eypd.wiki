@@ -1,10 +1,14 @@
 # Overview
 [This article](https://medium.com/samsung-internet-dev/6-myths-of-progressive-web-apps-81e28ca9d2b1)(published Oct. 7 2017)  describes PWA's what they are and what they are not. 
 
-Good Summary of [Progressive Web App Features](http://thinking.edynamic.net/are-progressive-web-apps-the-future-of-apps)
+This is a [good summary] (http://thinking.edynamic.net/are-progressive-web-apps-the-future-of-apps) of Progressive Web App Features
 
 # Recent Information 
 Google Chrome Summit 2017
+
+[Raising the bar](https://www.youtube.com/watch?v=PsgW-0M67TQ)for Web Experiences
+
+[Wordpress + PWA's](https://www.youtube.com/watch?v=Di7RvMlk9io) information starts at 10:13
 
 Progressive Web Apps:[Integrating with Browsers and Operating Systems](https://www.youtube.com/watch?v=_sLa0qhuqcA&feature=youtu.be&t=32m31s) **Improved Add To Homescreen starts at 6:30**
 
