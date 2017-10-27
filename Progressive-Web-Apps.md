@@ -12,7 +12,7 @@ Google Chrome Summit 2017
 
 Progressive Web Apps:[Integrating with Browsers and Operating Systems](https://www.youtube.com/watch?v=_sLa0qhuqcA&feature=youtu.be&t=32m31s) **(Improved 'Add To Homescreen' starts at 6:30)**
 
-[Kick Starting ](https://www.youtube.com/watch?v=goafiwzhKMI)  Your Journey to Progressive Web Apps. This is a good overview with specific examples for non-techies. Effective summary/pitch for other project managers. 
+[Kick Starting ](https://www.youtube.com/watch?v=goafiwzhKMI)  Your Journey to Progressive Web Apps. This is a good overview with specific examples for non-techies. This video illustrates an effective summary/pitch of PWA's for other project managers. 
 
 # Research
 Student Thesis: Exploring progressive web applications for health care. The [suggested guidelines](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1143994&dswid=-4559)  near the end of this thesis may be helpful.  
