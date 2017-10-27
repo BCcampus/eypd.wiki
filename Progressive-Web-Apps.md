@@ -17,7 +17,7 @@ Progressive Web Apps:[Integrating with Browsers and Operating Systems](https://w
 # Research
 Student Thesis: Exploring progressive web applications for health care. The [suggested guidelines](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1143994&dswid=-4559)  near the end of this thesis may be helpful.  
 
-[Student Thesis](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1105475&dswid=-4559)  "Can this PWA's match Native Android Applications in performance?"
+[Student Thesis](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1105475&dswid=-4559)  "Can PWA's match Native Android Applications in performance?"
 
 # Tools
 [Another Tool](https://www.webpagetest.org/result/171027_CM_c38c3f1146cfc4f00868ebe4ae3e4811/) other than Lighthouse? 
