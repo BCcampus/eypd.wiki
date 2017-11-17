@@ -1,6 +1,6 @@
 **Notes About The Task Results For Each Sprint**
 
-[PWA Sprint ](https://github.com/BCcampus/eypd/wiki/PWA-Sprint-Oct-30---Nov-3/_edit) October 30- November 3 
+[PWA Sprint ](https://github.com/BCcampus/eypd/wiki/PWA-Sprint-Oct-30--to-Nov-3/_edit) October 30- November 3 
 
 [Progressive Web Apps Info Page](https://github.com/BCcampus/eypd/wiki/Progressive-Web-Apps)
 
