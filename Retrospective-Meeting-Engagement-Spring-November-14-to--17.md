@@ -27,6 +27,7 @@ This sprint included issues that were a carry-over from the previous Sprint (PWA
 **What Worked:**
 * More comfortable with the terminology in what makes a PWA a PWA app. Lazy-loading and critical path, non-blocking scripts and how that would work in WordPress. 
 **Challenges**
+
 **Research**
 * Estimating research timing accurately is challenging. 
 * It felt odd not being able to produce anything from that but knowledge is power. 
