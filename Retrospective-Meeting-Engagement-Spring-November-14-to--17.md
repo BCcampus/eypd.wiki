@@ -6,6 +6,7 @@ This sprint included issues that were a carry-over from the previous Sprint (PWA
 **Brad**
 
 **What worked**
+
 **Service Workers**
 * More confident with the idea of a service worker, what to expect and what not to expect. Before I would see something and just copy it now I see it and understand it. Now the next step is to de-bug with javascript. 
 
