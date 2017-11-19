@@ -33,6 +33,8 @@ This sprint included issues that were a carry-over from the previous Sprint (PWA
 * It felt odd not being able to produce anything from that but knowledge is power. 
 * We are on the leading edge with PWA and Wordpress and there isn’t a lot of documentation, repositories, out there to find, or I have to try different approaches but I did find some. 
 
+**Other**
+
 * Using bootstrap with svg images  (particularly two separate svgs meant to be connected) in different containers 
 **Working Between Environments**
 * More parody with the event plugin (fields labels etc.)  between my development environment and the certification site. 
